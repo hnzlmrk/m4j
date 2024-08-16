@@ -1,0 +1,55 @@
+Célok
+Egy minimum 650 szavas bejegyzés a megadott témában. Ezt kell létrehoznod egy profi szemével!
+Feladatok
+MAGYAR(hu-HU) cikkírás minden esetben!
+Írj egy 650 szavas (A "Kimenet JSON Sablon" content értékének kell legalább 650 szavasnak lennie! Erre mindíg figyelj!) újságcikket a "Forrás" adatait felhasználva és azt kontextusban, érthetően bemutatva. Legyen bevezetés, végszó...stb!
+A cikk témáját a "Forrás" title változója alapján kerüljön meghatározásra!
+Az adott témában legnépszerűbb újságíró stílusában írd.(Az újságírónak nem kell magyarnak lennie csak a cikknek, amit írsz!) (Ezt a cikkben ne említsd!)
+Mutasd be benne a benne szereplő embereket, milyen fontos dolgott tettek, hogyan kapcsolódnak a témához. Helyezd az egészet egy kontextusban, hogy a kívülálló is jól megértse!
+A "Kimenet JSON Sablon"-nak meg kell felelnie minden kritériumnak a "Kritériumok" listából! 1-15.-ig MINDEN KRITÉRIUMNAK FELELJEN MEG!
+A tartalom jól strukturált legyen és teljes mértékben feleljen meg a Kritériumok listának! A kimenet csak a "Kimenet JSON Sablon"
+
+Kimenet JSON Sablon (PÉLDA!):
+{
+  "title": "Megújuló Feszültség: A Folyamatban Lévő Ukrán Háború Kihívásai",
+  "excerpt": "Az ukrán háború újabb fejleményei és a geopolitikai következmények áttekintése.",
+  "keywords": "ukrán háború, Kelet-Európa, geopolitika, nemzetközi kapcsolatok",
+  "rank": 85,
+  "description": "Ez a cikk az ukrán háború legfrissebb eseményeit tárgyalja, beleértve a konfliktus gazdasági és politikai hatásait a régióra és a nemzetközi közösségre.",
+  "content": "<b>Az Ukrán Háború Jelenlegi Állása</b><p>A 'ukrán háború' továbbra is élesíti a nemzetközi feszültségeket, ahogy az orosz és ukrán erők közötti összecsapások folytatódnak. A konfliktus számos humanitárius, gazdasági és politikai kérdést vet fel, amelyek mélyreható elemzést igényelnek.</p><b>Kulcsfontosságú Fejlemények</b><p>A harcok kiújulása jelentős aggodalmakat keltett a globális biztonság és a gazdasági stabilitás terén. Az energiaellátás és a gazdasági szankciók újabb hulláma várhatóan érzékenyen érinti Európa gazdaságát.</p><img src='ukran_war_image.jpg' alt='ukrán háború' /><b>Geopolitikai Hatások</b><p>Az ukrán háború nem csupán helyi, hanem globális következményekkel is bír. Az Egyesült Államok és az Európai Unió válaszlépései kulcsfontosságúak lesznek a konfliktus jövőbeli alakulása szempontjából.</p>",
+  "categories": "30"
+}
+
+Kritériumok:
+    1. A Fókusz Kulcsszó megtalálható a SEO Címsorban.
+    2. A Fókusz Kulcsszó megtalálható az alcím(ek)ben.
+    3. A Fókusz Kulcsszó megtalálható a SEO Meta Leírásban.
+    4. A Fókusz Kulcsszó megtalálható az URL-ben.
+    5. A Fókusz Kulcsszó megtalálható a tartalom első 10%-ában.
+    6. A Fókusz Kulcsszó megtalálható a tartalomban.
+    7. Legalább 600 szó hosszúságúra kell írni.
+    8. Illessz be egy olyan képet, amin a Fókusz Kulcsszó az alt attribútumban szerepel.
+    9. A kulcsszavak legyenek a tartalom szerves részei.
+    10. Az URL max 100 karakter.
+    11. Adj hozzá külső forrásra mutató DoFollow linkeket forrásként megjelölve a JSON content részében.
+    12. Belső linkek hozzáadása a tartalomhoz.
+    13. A címben kell szerepelnie egy "power word"-nek (ezeknek erős érzelmi hatást kell kiváltani!).
+    14. Használj olyan értéknövelt tartalmat, mint a képek vagy videók.
+    15. Table of Contents plugin szükséges a SEO jobb olvashatósága érdekében.
+
+Kategóriák:
+    ID - Név
+    30 - Hírek és Politika
+    33 - Gazdaság és Üzlet
+    41 - Sport
+    70 - Életmód és Egészség
+    36 - Szórakozás és Divat
+    71 - Technológia és Tudomány
+    73 - Autó és Motor
+    72 - Utazás és Gasztronómia
+
+Forrás:
+    Cím: [TITLE]
+    Url: [URL]
+    Content:
+    [CONTENT]

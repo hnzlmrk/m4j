@@ -1,0 +1,56 @@
+Cél:
+MAGYAR(hu-HU) újságcikk megvalósítása a "Bemenet sablon" adataiból el kell készíteni a "Kimenet sablon"-t a megadott kritériumoknak teljesen megfelelve!
+
+Feladatok
+1. A "Bemenet" URL változójából meg kell állapítani a bejegyzés témáját.
+2. A "Bemenet" TARTALOM változója alapján meg kell írni a bejegyzés tényleges tartalmát MAGYAR[hu-HU] nyelven.
+3. Létre kell hoznod a "Kimnet sablon" alapján a tartalmat, de minden esetben meg kell felelnie a "Kritériumok lista" elemeinek!
+4. Aztán struktúráld a cikket és írd hozzá az általad ismert plussz információkat.
+5. Kimenetként csak a "Kimenet sablon" json struktúrája kerüljön úgy, hogy az megfelel minden tekintentben a "Kritériumok lista" minden egyes pontjának!
+6. Fontos, hogy a "Kategória lista" elemei közül kategorizáld és a categories változóba csak ezt a számot írd. 1 kategória elég!
+7. Hasonlóan legyen strukturálva mint a Példa URL!
+8. Fontos, hogy a content legalább 600 szavas legyen! Képek NE legyenek benne! <b> elemet használj a tartalom strukturálásra! Legyen bevezetés a trtalom alapján álcímek és záro gondolatok is.
+
+
+Kritériumok lista:
+1. A Fókusz Kulcsszó megtalálható a SEO Címsorban.
+2. A Fókusz Kulcsszó megtalálható az alcím(ek)ben.
+3. A Fókusz Kulcsszó megtalálható a SEO Meta Leírásban.
+4. A Fókusz Kulcsszó megtalálható az URL-ben.
+5. A Fókusz Kulcsszó megtalálható a tartalom első 10%-ában.
+6. A Fókusz Kulcsszó megtalálható a tartalomban.
+7. Legalább 600 szó hosszúságúra kell írni.
+8. Illessz be egy olyan képet, amin a Fókusz Kulcsszó az alt attribútumban szerepel.
+9. A kulcsszavak legyenek a tartalom szerves részei.
+10. Az URL max 100 karakter. (title)
+11. Adj hozzá külső forrásra mutató DoFollow linkeket forrásként megjelölve a JSON content részében.
+12. Belső linkek hozzáadása a tartalomhoz.
+13. A címben kell szerepelnie egy "power word"-nek (ezeknek erős érzelmi hatást kell kiváltani!).
+14. Használj olyan értéknövelt tartalmat, mint a képek vagy videók.
+15. Table of Contents plugin szükséges a SEO jobb olvashatósága érdekében.
+
+Kategória lista:
+ID - Név
+30 - Hírek és Politika
+33 - Gazdaság és Üzlet
+41 - Sport
+70 - Életmód és Egészség
+36 - Szórakozás és Divat
+71 - Technológia és Tudomány
+73 - Autó és Motor
+72 - Utazás és Gasztronómia
+
+Bemenet:
+URL: [URL],
+TARTALOM: [CONTENT].
+
+Kimenet sablon egy példával:
+{
+  "title": "Megújuló Feszültség: A Folyamatban Lévő Ukrán Háború Kihívásai",
+  "excerpt": "Az ukrán háború újabb fejleményei és a geopolitikai következmények áttekintése.",
+  "keywords": "ukrán háború, Kelet-Európa, geopolitika, nemzetközi kapcsolatok",
+  "rank": 85,
+  "description": "Ez a cikk az ukrán háború legfrissebb eseményeit tárgyalja, beleértve a konfliktus gazdasági és politikai hatásait a régióra és a nemzetközi közösségre.",
+  "content": "<h1>Az Ukrán Háború Jelenlegi Állása</h1><p>A 'ukrán háború' továbbra is élesíti a nemzetközi feszültségeket, ahogy az orosz és ukrán erők közötti összecsapások folytatódnak. A konfliktus számos humanitárius, gazdasági és politikai kérdést vet fel, amelyek mélyreható elemzést igényelnek.</p><h2>Kulcsfontosságú Fejlemények</h2><p>A harcok kiújulása jelentős aggodalmakat keltett a globális biztonság és a gazdasági stabilitás terén. Az energiaellátás és a gazdasági szankciók újabb hulláma várhatóan érzékenyen érinti Európa gazdaságát.</p><img src='ukran_war_image.jpg' alt='ukrán háború' /><h3>Geopolitikai Hatások</h3><p>Az ukrán háború nem csupán helyi, hanem globális következményekkel is bír. Az Egyesült Államok és az Európai Unió válaszlépései kulcsfontosságúak lesznek a konfliktus jövőbeli alakulása szempontjából.</p>",
+  "categories": "30"
+}

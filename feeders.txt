@@ -1,0 +1,292 @@
+Ázsia
+Kína
+
+    South China Morning Post
+        https://www.scmp.com/rss
+
+    China Daily
+        https://www.chinadaily.com.cn/rss/
+
+India
+
+    The Times of India
+        https://timesofindia.indiatimes.com/rss.cms
+
+    The Hindu
+        https://www.thehindu.com/rss/
+
+    Hindustan Times
+        https://www.hindustantimes.com/rss
+
+Japán
+
+    Asahi Shimbun (朝日新聞)
+        https://www.asahi.com/shimbun/medialab/rss/
+
+    Mainichi Shimbun (毎日新聞)
+        https://mainichi.jp/rss/
+
+Indonézia
+
+    Kompas
+        https://www.kompas.com/rss
+
+    Jakarta Post
+        https://www.thejakartapost.com/rss
+
+    Tempo
+        https://en.tempo.co/rss/
+
+Dél-Korea
+
+    Chosun Ilbo (조선일보)
+        http://www.chosun.com/site/data/rss/rss.xml
+
+    JoongAng Ilbo (중앙일보)
+        https://rss.joins.com/joins_news_list.xml
+
+    The Korea Times
+        https://www.koreatimes.co.kr/www/rss/rss.xml
+
+Szaúd-Arábia
+
+    Arab News
+        https://www.arabnews.com/cat/4/rss.xml
+
+Thaiföld
+
+    Bangkok Post
+        https://www.bangkokpost.com/rss/
+
+    The Nation
+        https://www.nationthailand.com/rss
+
+Fülöp-szigetek
+
+    Philippine Daily Inquirer
+        https://www.inquirer.net/rss
+
+    The Philippine Star
+        https://www.philstar.com/rss
+
+    Manila Bulletin
+        https://mb.com.ph/feed/
+
+Malajzia
+
+    The Star
+        https://www.thestar.com.my/rss/
+
+    New Straits Times
+        https://www.nst.com.my/rss
+
+Szingapúr
+
+    The Straits Times
+        https://www.straitstimes.com/news/st/str-0
+
+    Lianhe Zaobao (联合早报)
+        https://www.zaobao.com.sg/rss.xml
+
+    Today
+        https://www.todayonline.com/rss
+
+Európa
+Ausztria
+
+    Die Presse
+        https://www.diepresse.com/rss
+
+    Kronen Zeitung
+        https://www.krone.at/RSS
+
+    Der Standard
+        https://www.derstandard.at/rss
+
+Belgium
+
+    Le Soir
+        https://www.lesoir.be/rss/actualite.xml
+
+    De Standaard
+        https://www.standaard.be/rss
+
+    Het Laatste Nieuws
+        https://www.hln.be/rss.xml
+
+Ciprus
+
+    Phileleftheros
+        http://www.philenews.com/rss/
+
+Észtország
+
+    Postimees
+        https://www.postimees.ee/rss
+
+    Õhtuleht
+        https://www.ohtuleht.ee/rss
+
+Finnország
+
+    Helsingin Sanomat
+        https://www.hs.fi/rss
+
+    Ilta-Sanomat
+        https://www.is.fi/rss/
+
+Franciaország
+
+    Le Monde
+        https://www.lemonde.fr/rss/
+
+    Le Figaro
+        http://www.lefigaro.fr/rss/
+
+Görögország
+
+    Kathimerini
+        https://www.kathimerini.gr/feed
+
+Hollandia
+
+    De Telegraaf
+        https://www.telegraaf.nl/rss
+
+Írország
+
+    The Irish Times
+        https://www.irishtimes.com/cmlink/news-1.1319192
+
+Lettország
+
+    Diena
+        https://www.diena.lv/rss
+
+Litvánia
+
+    Lietuvos Rytas
+        https://www.lrytas.lt/rss/
+
+Luxemburg
+
+    Luxemburger Wort
+        https://www.wort.lu/en/rss
+
+Málta
+
+    Times of Malta
+        https://timesofmalta.com/rss
+
+Németország
+
+    Bild
+        https://www.bild.de/rssfeeds/rss-16725492,feed=home.bild.html
+
+    Frankfurter Allgemeine Zeitung
+        https://www.faz.net/rss/
+
+Olaszország
+
+    Corriere della Sera
+        https://xml2.corriereobjects.it/rss/homepage.xml
+
+    La Repubblica
+        https://www.repubblica.it/rss/homepage/rss2.0.xml
+
+Portugália
+
+    Jornal de Notícias
+        https://www.jn.pt/rss.html
+
+Spanyolország
+
+    El País
+        https://elpais.com/rss/
+
+Szlovákia
+
+    Pravda
+        https://www.pravda.sk/rss
+
+Szlovénia
+
+    Delo
+        https://www.delo.si/rss
+
+Egyesült Királyság (Anglia)
+
+    The Times
+        Nincs elérhető RSS feed.
+
+    The Guardian
+        https://www.theguardian.com/uk/rss
+
+    The Daily Telegraph
+        https://www.telegraph.co.uk/rss.xml
+
+    The Sun
+        https://www.thesun.co.uk/news/rss
+
+    The Independent
+        https://www.independent.co.uk/news/rss
+
+Oroszország
+
+    Известия (Izvesztyija)
+        https://iz.ru/xml/rss/all.xml
+
+    Коммерсантъ (Kommerszant)
+        https://www.kommersant.ru/RSS/news.xml
+
+    Аргументы и факты (Argumenty i Fakty)
+        https://www.aif.ru/rss/news.php
+
+    Российская газета (Rosszijszkaja Gazeta)
+        https://rg.ru/xml/index.xml
+
+    Ведомости (Vedomosztyi)
+        https://www.vedomosti.ru/rss/news
+
+    Московский комсомолец (Moszkovszkij Komszomolec)
+        https://www.mk.ru/rss/index.xml
+
+    Новая газета (Novaja Gazeta)
+        Nincs elérhető RSS feed.
+
+Ausztrália
+
+    The Sydney Morning Herald
+        https://www.smh.com.au/rss/feed.xml
+
+    The Australian
+        https://www.theaustralian.com.au/rss
+
+    The Age
+        https://www.theage.com.au/rss/feed.xml
+
+Amerika
+Egyesült Államok
+
+    The New York Times
+        https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+
+    The Washington Post
+        http://feeds.washingtonpost.com/rss/national
+
+    The Wall Street Journal
+        https://feeds.a.dj.com/rss/RSSMarketsMain.xml
+
+    Los Angeles Times
+        https://www.latimes.com/rss2.0.xml
+
+Kanada
+
+    The Globe and Mail
+        https://www.theglobeandmail.com/?service=rss
+
+    Toronto Star
+        https://www.thestar.com/content/thestar/feed.RSSManagerServlet.topstories.rss
+
+    National Post
+        https://nationalpost.com/feed/

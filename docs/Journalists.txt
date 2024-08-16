@@ -1,0 +1,43 @@
+Journalists
+    - id INT(11)
+    - name VARCHAR(100) INDEX
+    - domain VARCHAR(100) INDEX
+    - rss VARCHAR(255) INDEX
+    - is_active TINYINT(1)
+    - created_at
+    - updated_at
+JournalistLinks
+    - id INT(11)
+    - journalists_id INT(11)
+    - url VARCHAR(255) INDEX
+    - is_new TINYINT(1)
+    - posts_id INT(11)
+    - title VARCHAR(100) INDEX
+    - keywords TEXT INDEX
+    - description VARCHAR(255) INDEX
+    - html VARCHAR(255) INDEX
+    - plaintext VARCHAR(255) INDEX
+    - image VARCHAR(255)
+    - audio VARCHAR(255)
+    - video VARCHAR(255)
+    - created_at
+    - updated_at
+Posts
+    - id INT(11)
+    - author_id INT(11)
+    - title VARCHAR(100) INDEX
+    - excerpt VARCHAR(255) INDEX
+    . keywords TEXT INDEX
+    - description VARCHAR(100) INDEX
+    - content TEXT INDEX
+    - image VARCHAR(255)
+    - video VARCHAR(255)
+    - audio VARCHAR(255)
+    - created_at
+    - updated_at
+Schedules
+    - id
+    - commant VARCHAR(255) INDEX
+    - schedule INT(11)
+    - created_at
+    - updated_at
